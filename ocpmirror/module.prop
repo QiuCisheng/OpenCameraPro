@@ -1,0 +1,6 @@
+id=ocpmirror
+name=OCP-帧输入(Demo of Xflip)
+version=v1.1
+versionCode=110
+author=CishengQiu
+description=OpenCameraPro 外部帧输入通道：OCP 打开「（实验性）允许外部帧输入」时，把系统相机拉到内屏并注入抓帧脚本，经 127.0.0.1:45871 推送预览帧；另提供外部快门（拍照后回传成片由 OCP 处理）。关闭开关或退出 OCP 即停止，工具在后台不抓帧。
